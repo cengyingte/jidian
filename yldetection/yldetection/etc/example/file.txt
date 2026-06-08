@@ -1,0 +1,74 @@
+[
+    {
+        "id": 1,
+        "url": "rtsp://admin:xmrbi556@192.168.173.249:554/ch01.264?dev=1",
+        "points": [
+            46,
+            288,
+            341,
+            642
+        ],
+        "imei": "a01-06-1",
+        "parkNo": "3502110030001",
+        "postUrl": "https://app.xmparking.net/cloud-api-task/taskWebService/message/sendEmergentMessage",
+        "secret": "TM9YQ1vo",
+        "doorNo": 10,
+        "laneNo": 1,
+        "compare": "./compare/1/1.jpg,./compare/1/2.jpg",
+        "score": 0.72
+    },
+    {
+        "id": 2,
+        "url": "rtsp://admin:xmrbi556@192.168.173.244:554/ch01.264?dev=1",
+        "points": [
+            552,
+            224,
+            799,
+            624
+        ],
+        "imei": "a01-06-2",
+        "parkNo": "3502110030001",
+        "postUrl": "https://app.xmparking.net/cloud-api-task/taskWebService/message/sendEmergentMessage",
+        "secret": "TM9YQ1vo",
+        "doorNo": 10,
+        "laneNo": 2,
+        "compare": "./compare/2/1.jpg,./compare/2/2.jpg",
+        "score": 0.72
+    },
+    {
+        "id": 3,
+        "url": "rtsp://admin:Xxjs18!36@192.168.17.101:554/cam/realmonitor?channel=1&subtype=0",
+        "points": [
+            898,
+            211,
+            1169,
+            546
+        ],
+        "imei": "a06-18-1",
+        "parkNo": "3502110030001",
+        "postUrl": "https://app.xmparking.net/cloud-api-task/taskWebService/message/sendEmergentMessage",
+        "secret": "TM9YQ1vo",
+        "doorNo": 10,
+        "laneNo": 3,
+        "compare": "./compare/3/1.jpg,./compare/3/2.jpg,./compare/3/3.jpg,./compare/3/4.jpg",
+        "score": 0.75
+    },
+    {
+        "id": 4,
+        "url": "rtsp://admin:MMk3de89@192.168.17.9:554/cam/realmonitor?channel=1&subtype=0",
+        "points": [
+            1059,
+            129,
+            1672,
+            797
+        ],
+        "imei": "a06-18-2",
+        "parkNo": "3502110030001",
+        "postUrl": "https://app.xmparking.net/cloud-api-task/taskWebService/message/sendEmergentMessage",
+        "secret": "TM9YQ1vo",
+        "doorNo": 10,
+        "laneNo": 4,
+        "compare": "./compare/4/1.jpg",
+        "score": 0.75
+    }
+]

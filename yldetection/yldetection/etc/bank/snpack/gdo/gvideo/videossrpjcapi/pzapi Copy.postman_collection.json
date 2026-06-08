@@ -1,0 +1,1039 @@
+{
+	"info": {
+		"_postman_id": "14e579f7-336f-438a-a09f-dc87a0a4f7a3",
+		"name": "pzapi Copy",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40129177"
+	},
+	"item": [
+		{
+			"name": "gettoken",
+			"event": [
+				{
+					"listen": "prerequest",
+					"script": {
+						"exec": [
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				},
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"const response = pm.response.json();\r",
+							"if (response.data.access_token) {\r",
+							"    // 将 Token 保存到全局变量或集合变量\r",
+							"    pm.collectionVariables.set(\"authToken\",  response.data.access_token);\r",
+							"}"
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJjYWNoZURhdGEiOiJ6aGdkZTM4ZDdlZjNiYzdmZmEiLCJpc3MiOiIxZTc3ODIxMmQwYTU0MTU0OTMwNDM0YzM3MjgzOTBjOCIsImF1ZCI6InpoZ2RlMzhkN2VmM2JjN2ZmYSIsImV4cCI6MTczMzEzNTcwMCwibmJmIjoxNzMzMTI4NTAwfQ.xxFbrm6MOhidSUyX7pJjzgl4Vt-PCT6ecRbDGviI5qE",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "Authorization",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": []
+				},
+				"url": {
+					"raw": "https://cloud.rbtmm.com/ssrpjc-api/getAccessToken?clientId=zhgd438d7ebf6f9fdc&secret=fc1e8521523c408392962805c6394a2e",
+					"protocol": "https",
+					"host": [
+						"cloud",
+						"rbtmm",
+						"com"
+					],
+					"path": [
+						"ssrpjc-api",
+						"getAccessToken"
+					],
+					"query": [
+						{
+							"key": "clientId",
+							"value": "zhgd438d7ebf6f9fdc"
+						},
+						{
+							"key": "secret",
+							"value": "fc1e8521523c408392962805c6394a2e"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "获取核验人员数据",
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "{{authToken}}",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "Authorization",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://172.16.180.247:5859/ssrpjc-api/hardware-api/robot/query-ai-hoisting-verify-list?bsnum=2024112710060001&vidiconId=e6353ee5-8325-47e4-a608-481a3df13fe8",
+					"protocol": "http",
+					"host": [
+						"172",
+						"16",
+						"180",
+						"247"
+					],
+					"port": "5859",
+					"path": [
+						"ssrpjc-api",
+						"hardware-api",
+						"robot",
+						"query-ai-hoisting-verify-list"
+					],
+					"query": [
+						{
+							"key": "bsnum",
+							"value": "2024112710060001"
+						},
+						{
+							"key": "vidiconId",
+							"value": "e6353ee5-8325-47e4-a608-481a3df13fe8"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://172.16.180.247:5859/ssrpjc-api/hardware-api/robot/association-hoisting-vidicon?bsnum=2024112710060001&vidiconId=e6353ee5-8325-47e4-a608-481a3df13fe8",
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "{{authToken}}",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "Authorization",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"bsnum\":\"2024112710060001\",\r\n    \"vidiconId\":\"e6353ee5-8325-47e4-a608-481a3df13fe8\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://172.16.180.247:5859/ssrpjc-api/hardware-api/robot/association-hoisting-vidicon?bsnum=2024112710060001&vidiconId=e6353ee5-8325-47e4-a608-481a3df13fe8",
+					"protocol": "http",
+					"host": [
+						"172",
+						"16",
+						"180",
+						"247"
+					],
+					"port": "5859",
+					"path": [
+						"ssrpjc-api",
+						"hardware-api",
+						"robot",
+						"association-hoisting-vidicon"
+					],
+					"query": [
+						{
+							"key": "bsnum",
+							"value": "2024112710060001"
+						},
+						{
+							"key": "vidiconId",
+							"value": "e6353ee5-8325-47e4-a608-481a3df13fe8"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "上传图片",
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "{{authToken}}",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "Authorization",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": "/C:/Users/57779/Desktop/new/dj/轨道工地/机器人端交互11.6/机器人端交互11.6/images/机器人端/u132.png"
+						},
+						{
+							"key": "folderId",
+							"value": "12",
+							"type": "default"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://172.16.180.247:5859/ssrpjc-api/upload-annex",
+					"protocol": "http",
+					"host": [
+						"172",
+						"16",
+						"180",
+						"247"
+					],
+					"port": "5859",
+					"path": [
+						"ssrpjc-api",
+						"upload-annex"
+					],
+					"query": [
+						{
+							"key": "key",
+							"value": "9317551f-d573-41bd-81b7-364bae290de1",
+							"disabled": true
+						}
+					]
+				},
+				"description": "上传图片"
+			},
+			"response": []
+		},
+		{
+			"name": "云旁站控制",
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "{{authToken}}",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "Authorization",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "vidiconId",
+							"value": "e6353ee5-8325-47e4-a608-481a3df13fe8",
+							"type": "default"
+						},
+						{
+							"key": "which",
+							"value": "true",
+							"type": "default"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://172.16.180.247:5859/ssrpjc-api/hardware-api/robot/cloud-control-robot",
+					"protocol": "http",
+					"host": [
+						"172",
+						"16",
+						"180",
+						"247"
+					],
+					"port": "5859",
+					"path": [
+						"ssrpjc-api",
+						"hardware-api",
+						"robot",
+						"cloud-control-robot"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "获取人员初始化信息",
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "{{authToken}}",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "Authorization",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://172.16.180.247:5859/ssrpjc-api/hardware-api/robot/query-personnel-verify-list?personnelIds=fb189a15-60f1-41ec-bf1f-116604774813,f83137f6-3732-4fed-93f6-9ef978c595d3,0509d7b6-6336-4bb0-81b1-8331abcb7e4d,898f477f-e8ac-40f8-b28b-8603c4a1a88a",
+					"protocol": "http",
+					"host": [
+						"172",
+						"16",
+						"180",
+						"247"
+					],
+					"port": "5859",
+					"path": [
+						"ssrpjc-api",
+						"hardware-api",
+						"robot",
+						"query-personnel-verify-list"
+					],
+					"query": [
+						{
+							"key": "personnelIds",
+							"value": "fb189a15-60f1-41ec-bf1f-116604774813,f83137f6-3732-4fed-93f6-9ef978c595d3,0509d7b6-6336-4bb0-81b1-8331abcb7e4d,898f477f-e8ac-40f8-b28b-8603c4a1a88a"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "分页查询吊装令列表",
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "{{authToken}}",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "Authorization",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://172.16.180.247:5859/ssrpjc-api/hardware-api/robot/query-ai-hoisting-order-page?vidiconId=e6353ee5-8325-47e4-a608-481a3df13fe8&page=1&limit=1000",
+					"protocol": "http",
+					"host": [
+						"172",
+						"16",
+						"180",
+						"247"
+					],
+					"port": "5859",
+					"path": [
+						"ssrpjc-api",
+						"hardware-api",
+						"robot",
+						"query-ai-hoisting-order-page"
+					],
+					"query": [
+						{
+							"key": "vidiconId",
+							"value": "e6353ee5-8325-47e4-a608-481a3df13fe8"
+						},
+						{
+							"key": "page",
+							"value": "1"
+						},
+						{
+							"key": "limit",
+							"value": "1000"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "获取吊装令详情",
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "{{authToken}}",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "Authorization",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://172.16.180.247:5859/ssrpjc-api/hardware-api/robot/find-ai-hoisting-order-detail?bsnum=2024112710060001",
+					"protocol": "http",
+					"host": [
+						"172",
+						"16",
+						"180",
+						"247"
+					],
+					"port": "5859",
+					"path": [
+						"ssrpjc-api",
+						"hardware-api",
+						"robot",
+						"find-ai-hoisting-order-detail"
+					],
+					"query": [
+						{
+							"key": "bsnum",
+							"value": "2024112710060001"
+						},
+						{
+							"key": "page",
+							"value": "1",
+							"disabled": true
+						},
+						{
+							"key": "limit",
+							"value": "1000",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "根据人脸识别人员信息",
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "{{authToken}}",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "Authorization",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "image",
+							"type": "file",
+							"src": "/C:/Users/57779/Desktop/new/dj/轨道工地/机器人端交互11.6/机器人端交互11.6/images/机器人端/u132.png"
+						},
+						{
+							"key": "bsnum",
+							"value": "2025032416320031",
+							"type": "default"
+						},
+						{
+							"key": "type",
+							"value": "1",
+							"type": "default"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://cloud.rbtmm.com/ssrpjc-api/hardware-api/robot/personnel-verify-face",
+					"protocol": "https",
+					"host": [
+						"cloud",
+						"rbtmm",
+						"com"
+					],
+					"path": [
+						"ssrpjc-api",
+						"hardware-api",
+						"robot",
+						"personnel-verify-face"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "获取旁站机器人核验数据",
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "{{authToken}}",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "Authorization",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://172.16.180.247:5859/ssrpjc-api/hardware-api/robot/query-ai-hoisting-verify-list?bsnum=2024112710060001&vidiconId=e6353ee5-8325-47e4-a608-481a3df13fe8",
+					"protocol": "http",
+					"host": [
+						"172",
+						"16",
+						"180",
+						"247"
+					],
+					"port": "5859",
+					"path": [
+						"ssrpjc-api",
+						"hardware-api",
+						"robot",
+						"query-ai-hoisting-verify-list"
+					],
+					"query": [
+						{
+							"key": "bsnum",
+							"value": "2024112710060001"
+						},
+						{
+							"key": "vidiconId",
+							"value": "e6353ee5-8325-47e4-a608-481a3df13fe8"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "删除图片",
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "{{authToken}}",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "Authorization",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "key",
+							"value": "9317551f-d573-41bd-81b7-364bae290de1",
+							"type": "default"
+						}
+					]
+				},
+				"url": {
+					"raw": "http://172.16.180.247:5859/ssrpjc-api/delete-annex",
+					"protocol": "http",
+					"host": [
+						"172",
+						"16",
+						"180",
+						"247"
+					],
+					"port": "5859",
+					"path": [
+						"ssrpjc-api",
+						"delete-annex"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "获取图片文件流",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				},
+				{
+					"listen": "prerequest",
+					"script": {
+						"exec": [
+							"// 引入 CryptoJS\r",
+							"const CryptoJS = require('crypto-js');\r",
+							"\r",
+							"// 获取当前时间戳（秒）\r",
+							"var times = parseInt((new Date()).getTime() / 1000);\r",
+							"console.log(\"generateTk time=\", times);\r",
+							"\r",
+							"// 加密密钥\r",
+							"var encryptKey = CryptoJS.enc.Utf8.parse('c3NycGpjLWFwaQ==');\r",
+							"\r",
+							"// 加密过程\r",
+							"var token = CryptoJS.AES.encrypt(\r",
+							"    CryptoJS.enc.Utf8.parse(times.toString()), // 时间戳作为明文\r",
+							"    encryptKey, // 密钥\r",
+							"    {\r",
+							"        iv: encryptKey, // 偏移量\r",
+							"        mode: CryptoJS.mode.CBC, // 加密模式\r",
+							"        padding: CryptoJS.pad.Pkcs7, // 填充方式\r",
+							"    }\r",
+							").toString(); // 转为字符串\r",
+							"\r",
+							"// 设置加密后的值为集合变量\r",
+							"pm.collectionVariables.set(\"tk\", token);\r",
+							"\r",
+							"// 日志输出加密后的 tk\r",
+							"console.log(\"Generated tk:\", token);\r",
+							""
+						],
+						"type": "text/javascript",
+						"packages": {}
+					}
+				}
+			],
+			"request": {
+				"auth": {
+					"type": "noauth"
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://172.16.180.247:5859/ssrpjc/annex/get-file-stream?annexId=f4fc986f-4af4-4c36-bd3d-519161cfcecb&tk={{tk}}",
+					"protocol": "http",
+					"host": [
+						"172",
+						"16",
+						"180",
+						"247"
+					],
+					"port": "5859",
+					"path": [
+						"ssrpjc",
+						"annex",
+						"get-file-stream"
+					],
+					"query": [
+						{
+							"key": "annexId",
+							"value": "f4fc986f-4af4-4c36-bd3d-519161cfcecb"
+						},
+						{
+							"key": "tk",
+							"value": "{{tk}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "统计旁站结果报告",
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "{{authToken}}",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "Authorization",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://172.16.180.247:5859/ssrpjc-api/hardware-api/robot/count-assistant-identify-report?vidiconId=e6353ee5-8325-47e4-a608-481a3df13fe8&bsnum=2024112616050000",
+					"protocol": "http",
+					"host": [
+						"172",
+						"16",
+						"180",
+						"247"
+					],
+					"port": "5859",
+					"path": [
+						"ssrpjc-api",
+						"hardware-api",
+						"robot",
+						"count-assistant-identify-report"
+					],
+					"query": [
+						{
+							"key": "vidiconId",
+							"value": "e6353ee5-8325-47e4-a608-481a3df13fe8"
+						},
+						{
+							"key": "bsnum",
+							"value": "2024112616050000"
+						},
+						{
+							"key": "recordId",
+							"value": "2",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "获取旁站异常情况列表",
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "{{authToken}}",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "Authorization",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://172.16.180.247:5859/ssrpjc-api/hardware-api/robot/query-assistant-identify-exception-list",
+					"protocol": "http",
+					"host": [
+						"172",
+						"16",
+						"180",
+						"247"
+					],
+					"port": "5859",
+					"path": [
+						"ssrpjc-api",
+						"hardware-api",
+						"robot",
+						"query-assistant-identify-exception-list"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "分页查询旁站记录",
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "{{authToken}}",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "Authorization",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://172.16.180.247:5859/ssrpjc-api/hardware-api/robot/query-assistant-identify-record-page?vidiconId=e6353ee5-8325-47e4-a608-481a3df13fe8&startTime=2024-11-04 08:53:02&endTime=2024-12-04 08:53:02&page=1&limit=10",
+					"protocol": "http",
+					"host": [
+						"172",
+						"16",
+						"180",
+						"247"
+					],
+					"port": "5859",
+					"path": [
+						"ssrpjc-api",
+						"hardware-api",
+						"robot",
+						"query-assistant-identify-record-page"
+					],
+					"query": [
+						{
+							"key": "vidiconId",
+							"value": "e6353ee5-8325-47e4-a608-481a3df13fe8"
+						},
+						{
+							"key": "startTime",
+							"value": "2024-11-04 08:53:02"
+						},
+						{
+							"key": "endTime",
+							"value": "2024-12-04 08:53:02"
+						},
+						{
+							"key": "page",
+							"value": "1"
+						},
+						{
+							"key": "limit",
+							"value": "10"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "分页查询旁站过程识别记录",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://172.16.180.247:5859/ssrpjc-api/hardware-api/robot/query-assistant-identify-page?vidiconId=e6353ee5-8325-47e4-a608-481a3df13fe8&bsnum=2024112616050000&page=1&limit=10",
+					"protocol": "http",
+					"host": [
+						"172",
+						"16",
+						"180",
+						"247"
+					],
+					"port": "5859",
+					"path": [
+						"ssrpjc-api",
+						"hardware-api",
+						"robot",
+						"query-assistant-identify-page"
+					],
+					"query": [
+						{
+							"key": "vidiconId",
+							"value": "e6353ee5-8325-47e4-a608-481a3df13fe8"
+						},
+						{
+							"key": "bsnum",
+							"value": "2024112616050000"
+						},
+						{
+							"key": "startTime",
+							"value": null,
+							"disabled": true
+						},
+						{
+							"key": "endTime",
+							"value": null,
+							"disabled": true
+						},
+						{
+							"key": "dataType",
+							"value": null,
+							"disabled": true
+						},
+						{
+							"key": "type",
+							"value": null,
+							"disabled": true
+						},
+						{
+							"key": "page",
+							"value": "1"
+						},
+						{
+							"key": "limit",
+							"value": "10"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "获取监控URL",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"auth": {
+					"type": "apikey",
+					"apikey": [
+						{
+							"key": "value",
+							"value": "{{authToken}}",
+							"type": "string"
+						},
+						{
+							"key": "key",
+							"value": "Authorization",
+							"type": "string"
+						}
+					]
+				},
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "id",
+							"value": "bfda2353-e67f-4ef6-8857-a3157e5b8aa5",
+							"type": "text"
+						},
+						{
+							"key": "streamType",
+							"value": "0",
+							"type": "text"
+						},
+						{
+							"key": "protocol",
+							"value": "rtsp",
+							"type": "text"
+						}
+					]
+				},
+				"url": {
+					"raw": "https://cloud.rbtmm.com/ssrpjc-api/query/video/getPreviewURL",
+					"protocol": "https",
+					"host": [
+						"cloud",
+						"rbtmm",
+						"com"
+					],
+					"path": [
+						"ssrpjc-api",
+						"query",
+						"video",
+						"getPreviewURL"
+					]
+				}
+			},
+			"response": []
+		}
+	],
+	"auth": {
+		"type": "apikey",
+		"apikey": [
+			{
+				"key": "value",
+				"value": "{{authToken}}",
+				"type": "string"
+			},
+			{
+				"key": "key",
+				"value": "Authorization",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "authToken",
+			"value": ""
+		},
+		{
+			"key": "tk",
+			"value": ""
+		}
+	]
+}

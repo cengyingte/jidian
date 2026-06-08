@@ -1,0 +1,398 @@
+{
+    "market": {
+        "bag": [
+            "",
+            [
+                null,
+                null
+            ]
+        ],
+        "upred": [
+            "color of upper-body clothing",
+            [
+                null,
+                "red"
+            ]
+        ],
+        "upblue": [
+            "color of upper-body clothing",
+            [
+                null,
+                "blue"
+            ]
+        ],
+        "hat": [
+            "",
+            [
+                null,
+                null
+            ]
+        ],
+        "downgreen": [
+            "color of lower-body clothing",
+            [
+                null,
+                "green"
+            ]
+        ],
+        "downbrown": [
+            "color of lower-body clothing",
+            [
+                null,
+                "brown"
+            ]
+        ],
+        "upyellow": [
+            "color of upper-body clothing",
+            [
+                null,
+                "yellow"
+            ]
+        ],
+        "up": [
+            "",
+            [
+                null,
+                null
+            ]
+        ],
+        "upgreen": [
+            "color of upper-body clothing",
+            [
+                null,
+                "green"
+            ]
+        ],
+        "handbag": [
+            "",
+            [
+                null,
+                null
+            ]
+        ],
+        "downgray": [
+            "color of lower-body clothing",
+            [
+                null,
+                "gray"
+            ]
+        ],
+        "clothes": [
+            "",
+            [
+                null,
+                null
+            ]
+        ],
+        "adult": [
+            "",
+            [
+                null,
+                null
+            ]
+        ],
+        "downblack": [
+            "color of lower-body clothing",
+            [
+                null,
+                "black"
+            ]
+        ],
+        "backpack": [
+            "",
+            [
+                null,
+                null
+            ]
+        ],
+        "downwhite": [
+            "color of lower-body clothing",
+            [
+                null,
+                "white"
+            ]
+        ],
+        "upblack": [
+            "color of upper-body clothing",
+            [
+                null,
+                "black"
+            ]
+        ],
+        "gender": [
+            "",
+            [
+                null,
+                null
+            ]
+        ],
+        "downyellow": [
+            "color of lower-body clothing",
+            [
+                null,
+                "yellow"
+            ]
+        ],
+        "downpink": [
+            "color of lower-body clothing",
+            [
+                null,
+                "pink"
+            ]
+        ],
+        "old": [
+            "",
+            [
+                null,
+                null
+            ]
+        ],
+        "down": [
+            "",
+            [
+                null,
+                null
+            ]
+        ],
+        "uppurple": [
+            "color of upper-body clothing",
+            [
+                null,
+                "purple"
+            ]
+        ],
+        "downpurple": [
+            "color of lower-body clothing",
+            [
+                null,
+                "purple"
+            ]
+        ],
+        "young": [
+            "",
+            [
+                null,
+                null
+            ]
+        ],
+        "teenager": [
+            "",
+            [
+                null,
+                null
+            ]
+        ],
+        "hair": [
+            "hair length",
+            [
+                "short hair",
+                "long hair"
+            ]
+        ],
+        "downblue": [
+            "color of lower-body clothing",
+            [
+                null,
+                "blue"
+            ]
+        ],
+        "upgray": [
+            "color of upper-body clothing",
+            [
+                null,
+                "gray"
+            ]
+        ],
+        "upwhite": [
+            "color of upper-body clothing",
+            [
+                null,
+                "white"
+            ]
+        ]
+    },
+    "pa100k": {
+        "Hat": [
+            "wearing hat",
+            [
+                null,
+                "yes"
+            ]
+        ],
+        "Glasses": [
+            "wearing glasses",
+            [
+                null,
+                "yes"
+            ]
+        ],
+        "ShortSleeve": [
+            "length of sleeve",
+            [
+                null,
+                "short"
+            ]
+        ],
+        "LongSleeve": [
+            "length of sleeve",
+            [
+                null,
+                "long"
+            ]
+        ],
+        "UpperStride": [
+            "upper cloth type",
+            [
+                null,
+                "stride"
+            ]
+        ],
+        "UpperLogo": [
+            "upper cloth type",
+            [
+                null,
+                "logo"
+            ]
+        ],
+        "UpperPlaid": [
+            "upper cloth type",
+            [
+                null,
+                "plaid"
+            ]
+        ],
+        "UpperSlice": [
+            "upper cloth type",
+            [
+                null,
+                "slice"
+            ]
+        ],
+        "LowerStripe": [
+            "lower cloth type",
+            [
+                null,
+                "stripe"
+            ]
+        ],
+        "LowerPattern": [
+            "lower cloth type",
+            [
+                null,
+                "pattern"
+            ]
+        ],
+        "LongCoat": [
+            "wearing long coat",
+            [
+                null,
+                "yes"
+            ]
+        ],
+        "Trousers": [
+            "wearing trousers",
+            [
+                null,
+                "yes"
+            ]
+        ],
+        "Shorts": [
+            "wearing shorts",
+            [
+                null,
+                "yes"
+            ]
+        ],
+        "Skirt&Dress": [
+            "wearing dress",
+            [
+                null,
+                "yes"
+            ]
+        ],
+        "Boots": [
+            "wearing boots",
+            [
+                null,
+                "yes"
+            ]
+        ],
+        "HandBag": [
+            "carrying bag",
+            [
+                null,
+                "hand bag"
+            ]
+        ],
+        "ShoulderBag": [
+            "carrying bag",
+            [
+                null,
+                "shoulder bag"
+            ]
+        ],
+        "Backpack": [
+            "carrying bag",
+            [
+                null,
+                "backpack"
+            ]
+        ],
+        "HoldObjectInFront": [
+            "",
+            [
+                null,
+                null
+            ]
+        ],
+        "AgeOver60": [
+            "age",
+            [
+                null,
+                "age over 60"
+            ]
+        ],
+        "Age18-60": [
+            "age",
+            [
+                null,
+                "age 18-60"
+            ]
+        ],
+        "AgeLess18": [
+            "age",
+            [
+                null,
+                "age less 18"
+            ]
+        ],
+        "Female": [
+            "gender",
+            [
+                "male",
+                "female"
+            ]
+        ],
+        "Front": [
+            "",
+            [
+                null,
+                null
+            ]
+        ],
+        "Side": [
+            "",
+            [
+                null,
+                null
+            ]
+        ],
+        "Back": [
+            "",
+            [
+                null,
+                null
+            ]
+        ]
+    }
+}

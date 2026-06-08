@@ -1,0 +1,24 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "g:/project/HD044_YL_DETECTION/03_软件文档/fx/yldetection/etc/bank/snpack/gdo/gall/gmubiaojiance",
+      "program": "g:/project/HD044_YL_DETECTION/03_软件文档/fx/yldetection/etc/bank/snpack/gdo/gall/gmubiaojiance/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}

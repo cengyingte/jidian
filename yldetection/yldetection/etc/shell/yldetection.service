@@ -1,0 +1,17 @@
+[Unit]
+Description=yldetection
+After=network.target nss-lookup.target iptables.service ip6tables.service zlm.service
+Wants=network.target
+
+[Service]
+Type=simple
+Restart=always
+RestartSec=30s
+WorkingDirectory=/home/xmrbi/data/yldetection
+PIDFile=/home/xmrbi/data/yldetection/yldetection.pid
+ExecStart=/home/xmrbi/data/yldetection/yldetection
+ExecStop=/bin/kill -s QUIT $MAINPID
+
+
+[Install]
+WantedBy=multi-user.target

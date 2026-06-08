@@ -1,0 +1,12 @@
+go 1.18
+
+use (
+    .
+    // G:\project\HD044_YL_DETECTION\03_软件文档\ck\platform\board\snpack
+    // ../snpack
+    // ..\platform\board\snpack
+    // ../platform/board/snpack
+    // ./etc/bank/snpack
+    etc/bank/snpack
+    //..\platform\server\snpack
+)
