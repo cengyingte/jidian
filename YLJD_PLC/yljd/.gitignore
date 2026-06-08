@@ -1,0 +1,10 @@
+.DS_Store
+/*.dll
+/*.exe
+/*.tar.gz
+/etc/logs/*
+yljd**
+get.sh
+/output/*
+/etc/example/*
+/etc/init.db
